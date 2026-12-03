@@ -31,10 +31,10 @@ An end-to-end HR Analytics project analyzing employee attrition patterns, compen
 ## Dashboard Preview
 
 ### 1. HR Employee Attrition Overview
-![Overview Dashboard](images/overview.png)
+![Overview Dashboard](overview.png.png)
 
 ### 2. Compensation & Demographics
-![Compensation & Demographics Dashboard](images/compensation_demographics.png)
+![Compensation & Demographics Dashboard](compensation_demographics.png.png)
 
 ---
 
