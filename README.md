@@ -31,10 +31,11 @@ An end-to-end HR Analytics project analyzing employee attrition patterns, compen
 ## Dashboard Preview
 
 ### 1. HR Employee Attrition Overview
-![Overview Dashboard](overview.png.png)
+<img width="1165" height="727" alt="Overview png" src="https://github.com/user-attachments/assets/ca84d9f1-5cff-4836-ae7d-6afabe3ef754" />
+
 
 ### 2. Compensation & Demographics
-![Compensation & Demographics Dashboard](compensation_demographics.png.png)
+<img width="1156" height="738" alt="Compensation Demographics png" src="https://github.com/user-attachments/assets/d7d5acd8-8edb-42e9-9d70-e23584778eae" />
 
 ---
 
